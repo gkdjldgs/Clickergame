@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3 uid="uid://bvgn2ofcb603x"]
+
+[ext_resource type="Script" uid="uid://bn1gpbfo3exqu" path="res://mainscene.gd" id="1_wtdyi"]
+[ext_resource type="PackedScene" uid="uid://x36hmmh8gs2u" path="res://clicker.tscn" id="2_xtb1e"]
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_wtdyi")
+
+[node name="Node2D" parent="." instance=ExtResource("2_xtb1e")]
